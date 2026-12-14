@@ -1,0 +1,500 @@
+[
+  {
+    "name": "Quiet non-vocal studio air",
+    "time": 0,
+    "frame": 1,
+    "source": "physical synthesis"
+  },
+  {
+    "name": "Receiver seating",
+    "time": 0.433333,
+    "frame": 14.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Trigger guard lock",
+    "time": 0.833333,
+    "frame": 26.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Trigger pivot seating",
+    "time": 1.433333,
+    "frame": 44.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Hammer seating",
+    "time": 1.633333,
+    "frame": 50.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Hammer spring seating",
+    "time": 1.866667,
+    "frame": 57.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Hammer spring seating delicate wire ring",
+    "time": 1.866667,
+    "frame": 57.0,
+    "source": "physical synthesis"
+  },
+  {
+    "name": "Rear sight block seating",
+    "time": 1.966667,
+    "frame": 60.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Barrel press-fit",
+    "time": 2.433333,
+    "frame": 74.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Lower handguard seating",
+    "time": 2.7,
+    "frame": 82.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Lower handguard seating wood body resonance",
+    "time": 2.706,
+    "frame": 82.18,
+    "source": "wood"
+  },
+  {
+    "name": "Gas block seating",
+    "time": 2.833333,
+    "frame": 86.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Gas tube snap",
+    "time": 3.066667,
+    "frame": 93.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Upper handguard seating",
+    "time": 3.166667,
+    "frame": 96.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Upper handguard seating wood body resonance",
+    "time": 3.172667,
+    "frame": 96.18,
+    "source": "wood"
+  },
+  {
+    "name": "Front sight seating",
+    "time": 3.266667,
+    "frame": 99.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Cleaning rod metallic ring",
+    "time": 3.433333,
+    "frame": 104.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Muzzle brake stop",
+    "time": 3.533333,
+    "frame": 107.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Buttstock seating",
+    "time": 4.033333,
+    "frame": 122.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Buttstock seating wood body resonance",
+    "time": 4.039333,
+    "frame": 122.18,
+    "source": "wood"
+  },
+  {
+    "name": "Grip ferrule lock",
+    "time": 4.2,
+    "frame": 127.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Grip ferrule lock wood body resonance",
+    "time": 4.206,
+    "frame": 127.18,
+    "source": "wood"
+  },
+  {
+    "name": "Bolt head seating",
+    "time": 4.5,
+    "frame": 136.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Carrier enters rails",
+    "time": 4.666667,
+    "frame": 141.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Recoil spring tang",
+    "time": 4.833333,
+    "frame": 146.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Recoil spring tang delicate wire ring",
+    "time": 4.833333,
+    "frame": 146.0,
+    "source": "physical synthesis"
+  },
+  {
+    "name": "Dust cover latch slam",
+    "time": 5.0,
+    "frame": 151.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Selector plate seating",
+    "time": 5.133333,
+    "frame": 155.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Magazine front lug",
+    "time": 5.6,
+    "frame": 169.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Magazine rear catch lock",
+    "time": 5.9,
+    "frame": 178.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Safety selector detent",
+    "time": 6.566667,
+    "frame": 198.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Safety selector detent",
+    "time": 13.766667,
+    "frame": 414.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Safety selector detent",
+    "time": 17.1,
+    "frame": 514.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "Carrier drawn rearward",
+    "time": 6.933333,
+    "frame": 209.0,
+    "source": "reload"
+  },
+  {
+    "name": "Carrier spring-driven lockup",
+    "time": 7.3,
+    "frame": 220.0,
+    "source": "reload"
+  },
+  {
+    "name": "Sear release and hammer strike",
+    "time": 8.766667,
+    "frame": 264.0,
+    "source": "metal_click"
+  },
+  {
+    "name": "AK-47 report 1",
+    "time": 9.0,
+    "frame": 271.0,
+    "source": "ak47"
+  },
+  {
+    "name": "Brass casing 1 bench bounce 1",
+    "time": 10.06348,
+    "frame": 302.904,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 1 bench bounce 2",
+    "time": 10.194379,
+    "frame": 306.831,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 1 bench bounce 3",
+    "time": 10.325279,
+    "frame": 310.758,
+    "source": "casings"
+  },
+  {
+    "name": "AK-47 report 2",
+    "time": 14.366667,
+    "frame": 432.0,
+    "source": "ak47"
+  },
+  {
+    "name": "Brass casing 2 bench bounce 1",
+    "time": 15.430146,
+    "frame": 463.904,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 2 bench bounce 2",
+    "time": 15.561046,
+    "frame": 467.831,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 2 bench bounce 3",
+    "time": 15.691946,
+    "frame": 471.758,
+    "source": "casings"
+  },
+  {
+    "name": "Downrange wet hit 1",
+    "time": 14.431667,
+    "frame": 433.95,
+    "source": "melon"
+  },
+  {
+    "name": "AK-47 report 3",
+    "time": 14.766667,
+    "frame": 444.0,
+    "source": "ak47"
+  },
+  {
+    "name": "Brass casing 3 bench bounce 1",
+    "time": 15.830146,
+    "frame": 475.904,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 3 bench bounce 2",
+    "time": 15.961046,
+    "frame": 479.831,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 3 bench bounce 3",
+    "time": 16.091946,
+    "frame": 483.758,
+    "source": "casings"
+  },
+  {
+    "name": "Downrange wet hit 2",
+    "time": 14.831667,
+    "frame": 445.95,
+    "source": "melon"
+  },
+  {
+    "name": "AK-47 report 4",
+    "time": 15.5,
+    "frame": 466.0,
+    "source": "ak47"
+  },
+  {
+    "name": "Brass casing 4 bench bounce 1",
+    "time": 16.56348,
+    "frame": 497.904,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 4 bench bounce 2",
+    "time": 16.694379,
+    "frame": 501.831,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 4 bench bounce 3",
+    "time": 16.825279,
+    "frame": 505.758,
+    "source": "casings"
+  },
+  {
+    "name": "Downrange wet hit 3",
+    "time": 15.565,
+    "frame": 467.95,
+    "source": "melon"
+  },
+  {
+    "name": "AK-47 report 5",
+    "time": 15.9,
+    "frame": 478.0,
+    "source": "ak47"
+  },
+  {
+    "name": "Brass casing 5 bench bounce 1",
+    "time": 16.96348,
+    "frame": 509.904,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 5 bench bounce 2",
+    "time": 17.094379,
+    "frame": 513.831,
+    "source": "casings"
+  },
+  {
+    "name": "Brass casing 5 bench bounce 3",
+    "time": 17.225279,
+    "frame": 517.758,
+    "source": "casings"
+  },
+  {
+    "name": "Downrange wet hit 4",
+    "time": 15.965,
+    "frame": 479.95,
+    "source": "melon"
+  },
+  {
+    "name": "Bullet boundary-layer Doppler pass",
+    "time": 9.833333,
+    "frame": 296.0,
+    "source": "physical synthesis"
+  },
+  {
+    "name": "Fruit entry rind rupture",
+    "time": 11.1,
+    "frame": 334.0,
+    "source": "melon"
+  },
+  {
+    "name": "Backwards entry liquid jet",
+    "time": 11.133333,
+    "frame": 335.0,
+    "source": "splash_small"
+  },
+  {
+    "name": "Hydrostatic cavity pressure impulse",
+    "time": 11.466667,
+    "frame": 345.0,
+    "source": "physical synthesis"
+  },
+  {
+    "name": "Fruit catastrophic rupture",
+    "time": 11.466667,
+    "frame": 345.0,
+    "source": "melon"
+  },
+  {
+    "name": "Broad expanding liquid splash",
+    "time": 11.533333,
+    "frame": 347.0,
+    "source": "splash"
+  },
+  {
+    "name": "Exit spray liquid",
+    "time": 11.666667,
+    "frame": 351.0,
+    "source": "splash_small"
+  },
+  {
+    "name": "Wet rind chunk landing 1",
+    "time": 12.333333,
+    "frame": 371.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 2",
+    "time": 12.433333,
+    "frame": 374.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 3",
+    "time": 12.533333,
+    "frame": 377.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 4",
+    "time": 12.6,
+    "frame": 379.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 5",
+    "time": 12.666667,
+    "frame": 381.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 6",
+    "time": 12.733333,
+    "frame": 383.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 7",
+    "time": 12.833333,
+    "frame": 386.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 8",
+    "time": 12.933333,
+    "frame": 389.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 9",
+    "time": 13.033333,
+    "frame": 392.0,
+    "source": "melon"
+  },
+  {
+    "name": "Wet rind chunk landing 10",
+    "time": 13.166667,
+    "frame": 396.0,
+    "source": "melon"
+  },
+  {
+    "name": "Small juice droplet",
+    "time": 13.22,
+    "frame": 397.6,
+    "source": "splash"
+  },
+  {
+    "name": "Small juice droplet",
+    "time": 13.37,
+    "frame": 402.1,
+    "source": "splash"
+  },
+  {
+    "name": "Small juice droplet",
+    "time": 13.61,
+    "frame": 409.3,
+    "source": "splash"
+  },
+  {
+    "name": "Small juice droplet",
+    "time": 16.17,
+    "frame": 486.1,
+    "source": "splash"
+  },
+  {
+    "name": "Small juice droplet",
+    "time": 16.45,
+    "frame": 494.5,
+    "source": "splash"
+  },
+  {
+    "name": "Small juice droplet",
+    "time": 16.71,
+    "frame": 502.3,
+    "source": "splash"
+  }
+]

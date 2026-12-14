@@ -1,0 +1,126 @@
+MASTER PROMPT — PHOTOREALISTIC AK-47 / AKM (7.62x39mm) MECHANICAL ASSEMBLY, FIRE MODES, SUPERSONIC BULLET-TIME & 3D VORONOI WATERMELON BALLISTIC DISINTEGRATION IN BLENDER 5.2 + STUDIO FOLEY AUDIO
+===================================================================================================================================================================================================
+
+Copy and paste the prompt below to build or recreate the entire procedural Blender 5.2 Python scene (`ak47_masterpiece.py`), 16 Full-HD (`1920x1080`) hero renders (`renders/`), 100% voice-free synchronized ballistic & mechanical foley soundtrack (`ak47_soundscape.wav`), and 540-frame (`18.0s @ 30 FPS`) Full-HD cinematic video (`ak47_masterpiece.mp4` via `encode_ak47_video_with_audio.py`) from scratch with zero external 3D mesh assets.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PROMPT
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Build a museum-grade, photorealistic, 100% procedural 3D AK-47 / AKM (`7.62x39mm`) mechanical assembly, live fire-mode switching (`SAFE` -> `ОД` Semi-Auto -> `АВ` Full-Auto), first-person iron-sight ADS, supersonic bullet-time, and downrange watermelon ballistic disintegration masterpiece in Blender 5.2+ using pure Python (`bmesh` / `bpy`, zero external `.obj`/`.fbx`/`.glb` models), paired with a frame-synchronized studio-foley audio engine (`encode_ak47_video_with_audio.py`) that outputs a `1920x1080 @ 30 FPS` (`540` frames = `18.00s`, `CRF 16`) cinematic MP4 (`ak47_masterpiece.mp4`) and `16` Full-HD hero stills.
+
+1. SCALE, COORDINATE SYSTEM & CLI MODES (`ak47_masterpiece.py`)
+   - Scale convention: `1.0 Blender Unit (BU) = 100 mm (10 cm)`. Total AK-47 / AKM rifle length = `8.80 BU` (`880 mm`).
+   - World axes:
+     * `+X` : Barrel bore & downrange ballistic flight axis (AK-47 spans `X = -3.80 .. +5.20`; downrange watermelon center at `MELON_X = +15.60`, `MELON_Z_CENTER = -0.02`, butcher-block tabletop at `MELON_TABLE_Z = -0.39`; main armory workbench at `Z = -2.35`).
+     * `-X` : Buttstock / rearward recoil direction.
+     * `+Z` : Upward (sight plane & dust cover; barrel bore centerline sits at exact `Z = 0.0, Y = 0.0`).
+     * `-Y` : Right side of rifle (stepped ejection port, curved charging handle, safety/fire-mode selector lever, 3D Cyrillic `АВ` / `ОД` markings).
+     * `+Y` : Left side of rifle (wire sling swivels, side-rail dovetail mount, cold-stamped Izhmash arrow-in-triangle + `1968` trunnion proof mark).
+   - CLI arguments (`--` separator in headless Blender):
+     * `--mode {stages,anim,build_only}` (`stages` renders all 16 hero PNGs into `renders/`; `anim` renders frames into `frames/frame_XXXX.png`; always saves `ak47_masterpiece.blend`).
+     * `--res-x 1920 --res-y 1080 --samples 48` (or `40` for `anim`), `--start-frame 1 --end-frame 540`.
+
+2. EVERY SMALL AK-47 / AKM GUNSMITH MECHANICAL DETAIL (23 ARTICULATED ASSEMBLIES)
+   Model every component procedurally with crisp beveled machining, authentic Soviet AKM proportions, and dedicated scene collections:
+   - `01_Barrel_And_Gas_System`:
+     * `415 mm` cold-hammer-forged barrel (`Barrel_01`) with 4-groove right-hand rifled hard-chrome bore, chamber mouth & feed ramp, external step journals, and `14x1mm LH` helical muzzle threads.
+     * Removable AKM `45°` asymmetric slant compensator (`MuzzleBrake_02`) with rear wrench flats, spring-detent locking notch, carbon-fouled interior baffle, and `720°` thread-on spin animation during assembly.
+     * `45°` angled gas block (`GasBlock_03`) with radial gas-relief bleed ports, barrel press rings, and front sling-loop collar.
+     * Fluted sheet-steel upper gas tube (`GasTube_04`) with front/rear locking ferrules and side gas-bleed vent holes.
+     * Front Sight Block (`FSB_05`) with smooth curved cylindrical protective sightears/hood, horizontal cylindrical windage drum, threaded vertical front sight post (co-witnessed along the exact sight line with the rear U-notch!), spring-loaded muzzle-brake detent pin protruding into the brake notch, and under-barrel T-slot bayonet lug.
+     * Under-barrel steel cleaning rod (`CleaningRod_06`) with slotted patch/jag head and threaded tip tucked beneath the FSB.
+   - `02_Receiver_And_Controls`:
+     * `1.0 mm` stamped steel AKM receiver shell (`Receiver_07`) with top guide rails, stepped right-side ejection-port cutout, smooth oval magazine-well reinforcement dimples embossed into both `-Y` and `+Y` walls, mushroomed 3D domed front and rear trunnion rivets on both walls, all **3 AKM FCG axis pins** with retaining flats on both walls (Hammer pin, Trigger pin, and the 3rd `Avtospusk` auto-sear pin), left-side optical dovetail scope rail (`+Y`), and a left-only cold-stamped Izhmash arrow-in-triangle + `1968` proof mark on the front trunnion (`+Y` only, never mirrored onto `-Y`).
+     * Rear Sight Block (`RSB_08`) with hinged tangent sight leaf (`100m–1000m` graduated body, spring-loaded range slider button, precision `U`-notch) and right-side gas-tube `Cheka` locking lever with detention leaf spring.
+     * Stamped, longitudinally ribbed top dust cover (`DustCover_09`) hinged at the front RSB slot (`-26° -> 0°` slam shut) with stepped ejection cutout and rear recoil-spring tang latch window.
+     * Riveted sheet-steel trigger guard + paddle magazine release catch (`TriggerGuard_10`) with a visible coiled torsion spring inside the catch housing.
+     * Right-side stamped steel safety/fire-mode selector lever (`Selector_11`) with keyhole pivot plate, operating shelf, detent dimple, subtle receiver scratch arc, and crisp 3D-embossed Cyrillic **`АВ`** (middle Full-Auto detent, `+11.5°`) and **`ОД`** (bottom Semi-Auto detent, `+21.5°`) markings below `SAFE` (`0°`).
+   - `03_Action_And_FCG_Internals`:
+     * Bolt carrier (`BoltCarrier_12`) machined with right-side curved charging handle, camming track, and long-stroke hard-chromed gas piston featuring gas sealing rings and subtle carbon-fouled tip.
+     * Rotating 2-lug bolt head (`BoltHead_13`) parented to the carrier that cams `35°` on lock/unlock, detailed with locking lugs, blued spring-loaded extractor claw & recess, bolt face, firing-pin channel, firing-pin tail, and retaining cross-pin.
+     * Telescopic recoil spring assembly (`RecoilSpring_14`): dual-rod guide wire, 26-turn helical music-wire recoil spring that dynamically compresses as the bolt cycles, and rear square locking tang protruding through the dust-cover window.
+     * Internal Fire-Control Group: rotating Hammer (`Hammer_15`, `-58°` cocked -> `0°` strike) wrapped by twin braided-wire hammer torsion springs (`HammerSpring_16`), plus dual-hook Trigger & Disconnector (`Trigger_17`, `0° -> +14.5°` pull) visible during open-receiver assembly and cutaway firing views.
+   - `04_Wood_Furniture_And_Grip`:
+     * Russian amber-shellac laminated birch buttstock (`Buttstock_18`) with ergonomic comb/toe, ribbed steel buttplate, dual slotted buttplate screws, spring-loaded cleaning-kit trapdoor flap, and left-side wire sling swivel.
+     * Laminated birch lower handguard (`LowerHandguard_19`) with finger-swell grasping grooves, side cooling vents, and stamped front steel retainer cap with locking cam lever, paired with matching arched upper wooden gas-tube handguard (`UpperHandguard_20`).
+     * Molded reddish-brown `AG-4S` Bakelite pistol grip (`PistolGrip_21`) with raised diamond-checkered side panels, steel grip ferrule, and bottom escutcheon screw.
+   - `05_Magazine_And_Ammunition` & `06_Ammunition_And_Cutaway`:
+     * Curved 30-round ribbed stamped-steel `7.62x39mm` magazine (`Magazine_22`) with front locking lug, rear locking tooth, front/rear spine weld seam, rear `30`-round witness hole, removable stamped floorplate + locking tab, anti-tilt follower, and staggered top brass cartridges (`MagAmmo_23`) that rock-and-lock (`+24° -> 0°`) into the magwell.
+     * Foreground armory display lineup: complete `7.62x39mm M43` round, `180°` longitudinal cutaway cartridge (showing copper-washed bimetal jacket, lead sleeve, mild-steel penetrator core, bottlenecked brass case, extruded cylindrical smokeless powder grains, flash holes, and brass primer cup/anvil), standalone 4-groove rifled `.311"` boat-tail spitzer projectile (`27.6 mm` true scale, never bloated), and struck spent brass casing.
+
+3. RENDER ENGINE, DUAL-RAY STUDIO HDRI WORLD, PROCEDURAL SHADERS & PURE ADDITIVE VFX
+   - Configure Blender 5.2 `BLENDER_EEVEE` (`EEVEE Next`) with raytracing enabled, `AgX - Medium High Contrast` view transform, shutter motion blur (`0.24` during `--mode anim`), and cinematic 3-point + downrange rim area lights.
+   - Dual-Ray Procedural Studio HDRI World: Use `ShaderNodeLightPath` (`Is Camera Ray`) so camera rays see a clean, dark-slate tactical range background while glossy/metallic/coat rays reflect bright overhead softbox strips, warm side key panels, and cool floor bounce—giving realistic specular highlights across gunmetal, chrome, wood lacquer, and wet watermelon pulp.
+   - Procedural Node Materials (zero external textures):
+     * `Mat_ParkerizedReceiver`: Micro-crystalline Voronoi manganese-phosphate matte charcoal steel (`Roughness 0.36–0.46`).
+     * `Mat_HotBluedSteel`: Deep satin-gloss oiled blued barrel/bolt-carrier steel with subtle edge wear.
+     * `Mat_HardChrome`: Mirror-bright `Metallic = 1.0, Roughness = 0.07` piston & rifled bore.
+     * `Mat_RussianShellacWood`: Organic 3D `Object`-space cathedral-grain laminated birch with multi-octave wave/noise distortion, warm amber-garnet shellac color ramp, fine wood-pore bump, and glossy lacquer `Coat Weight = 0.78`.
+     * `Mat_BakeliteGrip`: Deep rust-orange swirled phenolic resin with molded diamond checkering bump.
+     * `Mat_BallisticWoodBlock`: Staved tung-oiled oak/walnut butcher-block target table with individual plank seams, per-plank tone variation, and wood grain.
+   - Pure Optical Additive Muzzle Blast & Supersonic Ballistics VFX (`08_Firing_VFX_And_Ballistics`):
+     * Build slant-brake plasma core (`VFX_01a`), asymmetric `45°` directional outer gas lobes (`VFX_01b`), and 72 ultra-fine tapered incandescent propellant sparks (`VFX_01c`) using `ShaderNodeAddShader` (`Emission` + `Transparent BSDF`, `surface_render_method = 'BLENDED'`, `visible_shadow = False`) so transparent fringes add pure light with zero grey/black soot halos.
+     * Set `MuzzleFlashPointLight.data.use_shadow = False` to eliminate EEVEE Next virtual shadow-buffer overflow while casting realistic warm orange flash bounce across the barrel, FSB, and bench.
+     * Attach a gossamer single-surface open supersonic Schlieren Mach cone (`VFX_02b`, `UV.x` nose-to-tail quadratic fade + grazing Fresnel, `Alpha <= 0.045`, `visible_shadow = False`) and faint base-drag vapor trail (`VFX_02c`) to the `50,000 RPM` spinning `.311"` copper bullet (`VFX_02a`), hiding the Mach cone cleanly at `Frame 342` upon watermelon entry.
+     * Animate 5 ejecting `7.62x39mm` spent brass casings (`1` semi-auto + `4` full-auto) tumbling along parabolic arcs off the right ejection port (`-Y`) with a crisp bench bounce.
+
+4. TRUE 3D DOMAIN-WARPED VORONOI WATERMELON FRACTURE & NEWTONIAN BALLISTIC PHYSICS (`09_Watermelon_Target_And_Chunks`)
+   - Intact Upright Botanical Watermelon (`Melon_01_IntactRoot` at `X = 15.60, Y = 0.0, Z = -0.02`):
+     * Plump upright round-oval proportions (`R_EQ_X = 0.41, R_EQ_Y = 0.41, R_POL_Z = 0.42`) with 14 subtle vertical botanical meridian ribs, top stem-crown dimple, flat bottom table contact pad, and a curled green vine peduncle (`stem_pts`) at `+Z`.
+     * `Mat_WatermelonOuterRind`: Sun-ripened chartreuse/sage-green skin (`~78%`) crossed by 14 narrow dark hunter-green vertical meridian stripes and a fine dark-green Voronoi reticulated vein network (`UV` seam placed at `+Y` back face so camera views are 100% seamless).
+   - **38 Irregular 3D Domain-Warped Voronoi Fracture Chunks** (NO knife-cut crescent wedges or symmetric boat slices!):
+     * Define a smooth, globally bijective 3D fracture-domain warp `warp_fwd_3d(p) = p + warp_offset_3d(p)` (`||∇warp_offset|| < 0.52 < 1.0`, 3 sine/cosine octaves) and its exact **8-step Banach contraction fixed-point inverse** `warp_inv_3d(q)` (`< 0.05 mm` error).
+     * Build a closed `56 x 96` ellipsoid mesh in warped space, bisect into **38 unique 3D Voronoi polyhedra** (`bmesh.ops.bisect_plane` + `bmesh.ops.edgeloop_fill`), triangulate & subdivide interior fracture walls (`bmesh.ops.subdivide_edges(..., cuts=3)`), then map every vertex back to physical space via `warp_inv_3d`—turning flat Voronoi planes into jagged, sinuous, lightning-like botanical cracks across the green rind while keeping all 38 chunks 100% flush at impact (`Frame 334`).
+     * Apply a shared continuous 3D multi-octave cellular pulp displacement (`crag_disp_3d`) on interior vertices (`r_frac < 0.986`), assign continuous radial `MelonUV` (`UV.y = r_frac` so creamy off-white & lime pith appears ONLY at `0.86..0.99` near the outer skin while `< 0.86` is rich ruby-scarlet flesh), embed 3D glossy black teardrop seeds (`Mat_WatermelonSeed`) into interior fracture walls in the seed belt (`0.34 < r_frac < 0.75`), attach the curled green stem to whichever top shard owns `+Z`, split edges strictly on material boundaries so torn red flesh smooth-shades organically, and recenter every mesh around its true 3D centroid.
+     * `Mat_WatermelonCutInterior` & `Mat_WatermelonCrimsonFlesh`: Wet glistening freshly-torn watermelon flesh with `Roughness = 0.22`, thin juice-film clearcoat (`Coat Weight = 0.64, Coat Roughness = 0.08, Coat IOR = 1.34`), `Subsurface Weight = 0.10`, and granular Voronoi sugar-cell micro-bump (`Scale = 118, Strength = 0.42`).
+     * Cell roles: `[0]` `"base_husk"` (jagged bottom cradle), `[1..5]` 5 compact `"entry_shard"` splinters (`4–7 cm`) clustered around `(-0.38, 0, +0.02)` that flare outward in a hollow `(±Y, ±Z)` cone so Camera 11 has a 100% clear sightline of the copper `7.62mm` bullet piercing the front wound at `Frame 338`, `[6..12]` 7 `"exit_shard"` `+X` blowout shards (`[6, 7]` streak completely off the right edge of the table down to the lower bench at `Z = -2.32`), `[13..29]` 17 collar/flank/crown `"rind_slab"` chunks, and `[30..37]` 8 deep `"core_heart"` crimson chunks.
+   - **Secondary Ballistic Debris, Velocity-Stretched Liquid & Feathered Puddles**:
+     * **90 Irregular 3D Craggy Crimson Pulp Morsels** (`Melon_04`, deformed 3D icospheres, zero flat pancakes; first 18 launch backward at `Frame 334` with entry blowout).
+     * **150 Loose Glossy Black Teardrop Seeds** (`Melon_05`) scattering along Newtonian arcs onto the oak table.
+     * **280 Velocity-Aligned Liquid Ligaments & Atomized Micro-Droplets** (`Melon_06`, `visible_shadow = False`): elongated ruby-red streaks & fine flecks dynamically oriented along their instantaneous 3D velocity vector `v_inst = (vx, vy, vz - g*t)` via `v_inst.to_track_quat('X', 'Z')` and stretched proportionally to speed, trailing behind (never overtaking!) the supersonic exiting bullet at `Frame 353` and hiding via sub-frame scale drop upon hitting `MELON_TABLE_Z`.
+     * **6 Gossamer Zero-Edge Aerosol Mist Plumes** (`Melon_08`, `visible_shadow = False`): `Mat_WatermelonMist` fades radially to exact `Alpha = 0.0` at `r = 0.76 < 0.92` (`pow = 4.2`, peak `0.085`) so zero spherical/oval mesh outlines ever appear against the dark studio backdrop.
+     * **Feathered-Meniscus Table Juice Puddles** (`Melon_07`, `visible_shadow = False`): single-sided upward-facing meniscus caps with radial `UV.x` alpha feathering (`0.88 -> 0.0`) expanding smoothly across the staved oak planks (`Frames 341–540`).
+   - **Multi-Phase Ballistic Choreography, Static-Equilibrium Solver & Non-Overlapping Table Relaxation**:
+     * Use sub-frame visibility swaps (`[333.4 -> 333.6]`, outside the `±0.12` shutter window of `Frames 333` and `334`) so `Melon_01_IntactRoot` swaps into the 38 Voronoi cells with **zero scale-pop motion blur**.
+     * **Phase 1 (`Frames 334–342`, Hero `render_10` @ `Frame 338`)**: Copper bullet pierces `-X` rind (`X = 15.09` at `Frame 338`); the 5 `"entry_shard"` splinters, 18 entry pulp morsels, and 52 entry liquid jets blast backward-left while a `-X -> +X` internal hydrostatic pressure wave swells non-entry Voronoi cells radially (`up to 2.8 cm`) with `~5°` peel tilt, opening sinuous 3D cracks across the green rind.
+     * **Phase 2 (`Frames 340–389`, Hero `render_11` @ `Frame 353`, Hero `render_12` @ `Frame 392`)**: Smoothly speed-ramp physical time `t_phys` from Phantom slow-motion (`~0.42x` through `Frame 353`, where Bullet #1 leads the `+X` exit spray cone at `X = 16.68`) into real-time Newtonian gravity (`g = 9.81 m/s²`), tumbling each chunk `360°–720°` around an outward-peeling 3D axis via continuous Quaternion-to-Euler unwrapping (`q.to_euler('XYZ', prev_eul)`).
+     * Compute each chunk's resting pose `rot_rest` using a **Gravitational Static-Equilibrium Solver** (minimizing center-of-mass height `com_height = -min_z` across 52 candidate 3D orientations so **zero chunks ever balance upright on a sharp tip**) plus a **16-pass 2D rigid-radius tabletop relaxation** so settled shards never overlap on the oak table, landing at individual staggered times (`Frames 356–385`) with a damped wet hop (`1–3.5 cm`) and `5.5%` outward wet slide.
+     * **Phase 3 (`Frames 468–492`, Hero `render_15` @ `Frame 480`)**: Secondary full-auto burst rounds raking downrange jolt the base husk, kick a subset of table chunks & morsels into secondary hops, and trigger fresh liquid spray streaks & mist puffs.
+
+5. 17-CAMERA MULTI-ANGLE TIMELINE & 16 FULL-HD HERO STILLS (`540 FRAMES @ 30 FPS = 18.00s`)
+   Bind 17 animated cameras with tracked look-at targets to `scene.timeline_markers` across 3 acts:
+   - **Act I — Gunsmith Part-by-Part Assembly (`Frames 001–188`)**:
+     * `Cam 01` (`001–028`, Still `render_01` @ `010`): Wide orbit around all 23 floating exploded blueprint components; Receiver & Trigger Guard lock at center.
+     * `Cam 02` (`029–060`, Still `render_02` @ `046`): `58mm` macro of dual-hook Trigger, Disconnector, braided-spring Hammer & Rear Sight Block seating into open receiver.
+     * `Cam 03` (`061–108`, Still `render_03` @ `104`): Dolly along Barrel press-fit, Birch Handguards, `45°` Gas Block, Gas Tube, FSB, Cleaning Rod & `720°` spinning Slant Muzzle Brake.
+     * `Cam 04` (`109–156`, Still `render_04` @ `130`): Buttstock, Bakelite Grip, Rotating Bolt + Gas Piston Carrier, Recoil Spring, hinged Dust Cover slam & Selector (`SAFE`).
+     * `Cam 05` (`157–188`, Still `render_05` @ `171`): Low side macro of 30-round curved steel Magazine `+24° -> 0°` rock-and-lock into paddle catch; display stand rises.
+   - **Act II — `SAFE -> ОД` Semi-Auto, ADS POV, Bullet-Time & Watermelon Explosion (`Frames 189–402`)**:
+     * `Cam 06` (`189–228`, Still `render_06` @ `206`): `68mm` macro of Selector snapping from `SAFE (0°)` to `SEMI-AUTO ОД (+21.5°)`, followed by full Bolt Carrier rack & round chambering.
+     * `Cam 07` (`229–254`, Still `render_07` @ `244`): First-person shooter ADS POV aligned directly through Rear Sight `U`-notch & curved FSB hood onto the downrange Watermelon.
+     * `Cam 08` (`255–270`): Receiver cutaway macro showing Trigger pull (`+14.5°`) & Hammer release striking firing pin (`Frame 264`).
+     * `Cam 09` (`271–295`, Still `render_08` @ `275`): Front-quarter muzzle close-up of Shot #1 additive slant-brake fireball, tapered sparks, emerging `7.62mm` bullet & ejecting Brass Casing #1.
+     * `Cam 10` (`296–330`, Still `render_09` @ `316`): Bullet-time tracking pan alongside the spinning `.311"` copper boat-tail bullet & gossamer Schlieren Mach cone.
+     * `Cam 11` (`331–344`, Still `render_10` @ `338`): `46mm` macro of copper bullet piercing front-left watermelon flank, flaring entry splinters & sinuous 3D hydrostatic rind cracks.
+     * `Cam 12` (`345–374`, Still `render_11` @ `353`): Slow-motion orbital shot of the catastrophic 38-cell 3D Voronoi watermelon explosion, velocity-stretched spray cone & exiting copper bullet.
+     * `Cam 13` (`375–402`, Still `render_12` @ `392`): High-angle crane push-in over staggered irregular 3D watermelon shards settling flat in glossy crimson puddles on staved oak.
+   - **Act III — `ОД -> АВ` Full-Auto Mode, 4-Shot Cyclic Burst & Armory Finale (`Frames 403–540`)**:
+     * `Cam 14` (`403–426`, Still `render_13` @ `418`): `72mm` macro of Selector clicking up from `ОД` into the middle `FULL-AUTO АВ (+11.5°)` detent.
+     * `Cam 15` (`427–462`, Still `render_14` @ `446`): Right-quarter close-up with kinetic recoil camera shake across Full-Auto Shots #2 & #3 (`Frames 432, 444`), reciprocating carrier & flying brass.
+     * `Cam 16` (`463–502`, Still `render_15` @ `480`): Wide `28mm` full-range profile capturing Full-Auto Shots #4 & #5 (`Frames 466, 478`) raking into the downrange watermelon debris on the oak table.
+     * `Cam 17` (`503–540`, Still `render_16` @ `526`): Selector clicks back to `SAFE (0°)` (`Frame 514`) as camera glides out past the `180°` cutaway `7.62x39mm` cartridge showcase and complete AK-47.
+
+6. 100% VOICE-FREE STUDIO FOLEY & BALLISTIC COLLISION AUDIO PIPELINE (`encode_ak47_video_with_audio.py`)
+   - Generate `ak47_soundscape.wav` (`18.00s`, `44.1 kHz`, 16-bit stereo) with **strictly ZERO human voices, vocal grunts, or RPG pain groans anywhere in the mix**—using only verified non-vocal real mechanical/gunshot/watermelon/rind/splash recordings plus physical synthesis:
+     * `0.00s–6.20s` (`Frames 001–186`): Tactical armory room tone + frame-accurate metallic assembly foley (receiver lock, sear/spring clicks, heavy barrel press, gas-tube snap, cleaning-rod ring, bolt rail slide, dust-cover latch slam, magazine front-lug clack & rear paddle-catch lock).
+     * `6.60s` (`Frame 198`), `13.80s` (`Frame 414`), `17.10s` (`Frame 513`): Crisp Kalashnikov stamped-steel safety selector detent clicks (`SAFE -> ОД`, `ОД -> АВ`, `АВ -> SAFE`).
+     * `6.97s–7.35s` (`Frames 209–221`): Full two-stage steel bolt carrier rack rearward and spring-driven battery lockup.
+     * `8.80s` (`Frame 264`): Dry crisp sear release & hammer strike transient.
+     * `9.03s` (`Frame 271`) & `14.38s, 14.78s, 15.52s, 15.92s` (`Frames 431, 443, 466, 478`): Authoritative real `7.62x39mm` AK-47 gunshots layered with reciprocating steel bolt-carrier clatter and high-pitched ringing brass casings bouncing on the bench.
+     * `9.87s–11.10s` (`Frames 296–333`): Band-swept Doppler supersonic bullet-time boundary-layer airflow whoosh.
+     * `11.13s–11.47s` (`Frames 334–344`, Bullet Entry): Real non-vocal watermelon bullet smack + crisp fibrous rind crunch + high-pressure wet backward jet splash.
+     * `11.50s–12.37s` (`Frames 345–371`, Hydrostatic Explosion): Synthesized sub-bass hydrostatic cavity pressure thump (`95 Hz -> 26 Hz` pitch-dropped fluid impulse) + real hollow watermelon rupture + multi-layered explosive liquid splash.
+     * `12.40s–13.20s` (`Frames 372–396`, Tabletop Aftermath): Staggered multi-wave wet watermelon chunk thuds, rind slaps, and liquid splatters landing across the hardwood butcher-block table.
+     * `14.45s, 14.85s, 15.58s, 15.98s`: Distinct downrange panned wet watermelon chunk hits & splashes `~65 ms` after each of the 4 full-auto burst shots.
+   - Apply subtle stereo armory early reflections (`33 ms, 67 ms, 118 ms` taps) and transparent soft-knee peak limiting (`0.96` ceiling), then mux `frames/frame_%04d.png` + `ak47_soundscape.wav` via `ffmpeg` (`-c:v libx264 -pix_fmt yuv420p -crf 16 -preset slow -c:a aac -b:a 192k -movflags +faststart`) into `ak47_masterpiece.mp4`.

@@ -1,0 +1,13 @@
+{
+  "duration_seconds": 18.0,
+  "sample_rate": 44100,
+  "channels": 2,
+  "bits": 16,
+  "peak_dbfs": -1.665653310342594,
+  "rms_dbfs": -24.530928985057496,
+  "integrated_lufs": -19.26,
+  "true_peak_dbfs": -1.67,
+  "events": 83,
+  "voices": false,
+  "music": false
+}

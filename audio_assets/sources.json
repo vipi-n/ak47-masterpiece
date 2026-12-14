@@ -1,0 +1,66 @@
+[
+  {
+    "key": "ak47",
+    "creator": "dwightsabeast",
+    "page": "https://freesound.org/people/dwightsabeast/sounds/395572/",
+    "media_url": "https://cdn.freesound.org/previews/395/395572_4144277-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "splash",
+    "creator": "qubodup",
+    "page": "https://freesound.org/people/qubodup/sounds/210428/",
+    "media_url": "https://cdn.freesound.org/previews/210/210428_71257-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "splash_small",
+    "creator": "qubodup",
+    "page": "https://freesound.org/people/qubodup/sounds/737234/",
+    "media_url": "https://cdn.freesound.org/previews/737/737234_71257-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "metal_click",
+    "creator": "newagesoup",
+    "page": "https://freesound.org/people/newagesoup/sounds/337865/",
+    "media_url": "https://cdn.freesound.org/previews/337/337865_4067257-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "melon",
+    "creator": "bdavis",
+    "page": "https://freesound.org/people/bdavis/sounds/169139/",
+    "media_url": "https://cdn.freesound.org/previews/169/169139_397575-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "wood",
+    "creator": "michorvath",
+    "page": "https://freesound.org/people/michorvath/sounds/269717/",
+    "media_url": "https://cdn.freesound.org/previews/269/269717_3094998-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "reload",
+    "creator": "michorvath",
+    "page": "https://freesound.org/people/michorvath/sounds/427593/",
+    "media_url": "https://cdn.freesound.org/previews/427/427593_3094998-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "casings",
+    "creator": "Dredile",
+    "page": "https://freesound.org/people/Dredile/sounds/177863/",
+    "media_url": "https://cdn.freesound.org/previews/177/177863_1046667-hq.mp3",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+]

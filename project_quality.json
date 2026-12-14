@@ -1,0 +1,224 @@
+{
+  "blender": "5.2.2 LTS",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frame_start": 1,
+  "frame_end": 540,
+  "cameras": 17,
+  "camera_cuts": 17,
+  "assembly_roots": 23,
+  "fracture_cells": 38,
+  "fracture": [
+    {
+      "name": "Melon_02_00_base_husk",
+      "closed": true,
+      "vertices": 1086
+    },
+    {
+      "name": "Melon_02_01_entry_shard",
+      "closed": true,
+      "vertices": 284
+    },
+    {
+      "name": "Melon_02_02_entry_shard",
+      "closed": true,
+      "vertices": 348
+    },
+    {
+      "name": "Melon_02_03_entry_shard",
+      "closed": true,
+      "vertices": 312
+    },
+    {
+      "name": "Melon_02_04_entry_shard",
+      "closed": true,
+      "vertices": 249
+    },
+    {
+      "name": "Melon_02_05_entry_shard",
+      "closed": true,
+      "vertices": 316
+    },
+    {
+      "name": "Melon_02_06_exit_shard",
+      "closed": true,
+      "vertices": 278
+    },
+    {
+      "name": "Melon_02_07_exit_shard",
+      "closed": true,
+      "vertices": 391
+    },
+    {
+      "name": "Melon_02_08_exit_shard",
+      "closed": true,
+      "vertices": 387
+    },
+    {
+      "name": "Melon_02_09_exit_shard",
+      "closed": true,
+      "vertices": 337
+    },
+    {
+      "name": "Melon_02_10_exit_shard",
+      "closed": true,
+      "vertices": 333
+    },
+    {
+      "name": "Melon_02_11_exit_shard",
+      "closed": true,
+      "vertices": 328
+    },
+    {
+      "name": "Melon_02_12_exit_shard",
+      "closed": true,
+      "vertices": 430
+    },
+    {
+      "name": "Melon_02_13_rind_slab",
+      "closed": true,
+      "vertices": 588
+    },
+    {
+      "name": "Melon_02_14_rind_slab",
+      "closed": true,
+      "vertices": 636
+    },
+    {
+      "name": "Melon_02_15_rind_slab",
+      "closed": true,
+      "vertices": 653
+    },
+    {
+      "name": "Melon_02_16_rind_slab",
+      "closed": true,
+      "vertices": 556
+    },
+    {
+      "name": "Melon_02_17_rind_slab",
+      "closed": true,
+      "vertices": 559
+    },
+    {
+      "name": "Melon_02_18_rind_slab",
+      "closed": true,
+      "vertices": 164
+    },
+    {
+      "name": "Melon_02_19_rind_slab",
+      "closed": true,
+      "vertices": 510
+    },
+    {
+      "name": "Melon_02_20_rind_slab",
+      "closed": true,
+      "vertices": 498
+    },
+    {
+      "name": "Melon_02_21_rind_slab",
+      "closed": true,
+      "vertices": 379
+    },
+    {
+      "name": "Melon_02_22_rind_slab",
+      "closed": true,
+      "vertices": 164
+    },
+    {
+      "name": "Melon_02_23_rind_slab",
+      "closed": true,
+      "vertices": 424
+    },
+    {
+      "name": "Melon_02_24_rind_slab",
+      "closed": true,
+      "vertices": 484
+    },
+    {
+      "name": "Melon_02_25_rind_slab",
+      "closed": true,
+      "vertices": 587
+    },
+    {
+      "name": "Melon_02_26_rind_slab",
+      "closed": true,
+      "vertices": 392
+    },
+    {
+      "name": "Melon_02_27_rind_slab",
+      "closed": true,
+      "vertices": 688
+    },
+    {
+      "name": "Melon_02_28_rind_slab",
+      "closed": true,
+      "vertices": 889
+    },
+    {
+      "name": "Melon_02_29_rind_slab",
+      "closed": true,
+      "vertices": 1088
+    },
+    {
+      "name": "Melon_02_30_core_heart",
+      "closed": true,
+      "vertices": 182
+    },
+    {
+      "name": "Melon_02_31_core_heart",
+      "closed": true,
+      "vertices": 218
+    },
+    {
+      "name": "Melon_02_32_core_heart",
+      "closed": true,
+      "vertices": 200
+    },
+    {
+      "name": "Melon_02_33_core_heart",
+      "closed": true,
+      "vertices": 146
+    },
+    {
+      "name": "Melon_02_34_core_heart",
+      "closed": true,
+      "vertices": 128
+    },
+    {
+      "name": "Melon_02_35_core_heart",
+      "closed": true,
+      "vertices": 236
+    },
+    {
+      "name": "Melon_02_36_core_heart",
+      "closed": true,
+      "vertices": 218
+    },
+    {
+      "name": "Melon_02_37_core_heart",
+      "closed": true,
+      "vertices": 164
+    }
+  ],
+  "all_fracture_cells_closed": true,
+  "original_source_blocks": [
+    "ak47_masterpiece.py",
+    "encode_ak47_video_with_audio.py",
+    "scene_rifle.py",
+    "scene_watermelon.py"
+  ],
+  "audio": [
+    {
+      "name": "ak47_soundscape.wav",
+      "packed": true
+    }
+  ],
+  "fonts": [],
+  "external_mesh_libraries": 0,
+  "image_textures": 0,
+  "samples": 40,
+  "render_engine": "BLENDER_EEVEE"
+}
